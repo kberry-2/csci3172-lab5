@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Recommender</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Recipe Recommender</h1>
+    <p>Find recipes based on ingredients and dietary restrictions.</p>
+
+    <label for="ingredients">Ingredients</label>
+    <input type="text" id="ingredients" placeholder="e.g. chicken, tomato, rice" required>
+
+    <label for="diet">Dietary restriction</label>
+    <select id="diet">
+      <option value="">None</option>
+      <option value="vegetarian">Vegetarian</option>
+      <option value="vegan">Vegan</option>
+      <option value="gluten free">Gluten Free</option>
+    </select>
+
+    <button id="searchBtn">Search Recipes</button>
+
+    <div id="status" aria-live="polite"></div>
+    <div id="results"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

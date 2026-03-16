@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+}
+
+.container {
+  width: 80%;
+  max-width: 900px;
+  margin: 30px auto;
+  background-color: white;
+  padding: 25px;
+}
+
+input, select, button {
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+button {
+  cursor: pointer;
+}
+
+#status {
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.recipe-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 20px;
+  background-color: #fafafa;
+}
+
+.recipe-card h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.recipe-card img {
+  width: 100%;
+  max-width: 400px;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.recipe-card p {
+  margin: 8px 0;
+}
+
+.recipe-card ul {
+  margin-top: 8px;
+  padding-left: 20px;
+}
+
+.recipe-card a {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+input:focus, select:focus, button:focus {
+  outline: 2px solid #333;
+}
