@@ -1,0 +1,23 @@
+{
+  "name": "csci3172-lab5",
+  "version": "1.0.0",
+  "description": "Simple recipe app for Lab 5",
+  "main": "netlify/functions/api.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "start": "node netlify/functions/api.js"
+  },
+  "dependencies": {
+    "@netlify/functions": "^2.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "serverless-http": "^3.2.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jsdom": "^26.0.0",
+    "netlify-cli": "^17.0.0",
+    "supertest": "^7.0.0"
+  }
+}
